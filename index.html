@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Student Bag in English and Arabic.">
+  <title>Student Bag Privacy Policy | سياسة الخصوصية</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f4f6f8;
+      --surface: #fff;
+      --text: #182536;
+      --muted: #45556b;
+      --link: #174c8a;
+      --border: #bdc9d8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111923;
+        --surface: #192534;
+        --text: #ecf2fb;
+        --muted: #c2cedd;
+        --link: #aecfff;
+        --border: #61758d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    header { background: var(--surface); border-block-end: 1px solid var(--border); }
+    .wrap { max-inline-size: 52rem; margin-inline: auto; padding-inline: 1rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; padding-block: .5rem; }
+    nav a { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
+    main { padding-block: clamp(1rem, 4vw, 3rem); }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: .75rem;
+      padding: clamp(1rem, 5vw, 3rem);
+      overflow-wrap: anywhere;
+    }
+    article + article { margin-block-start: 1.5rem; }
+    h1, h2, h3 { line-height: 1.3; }
+    h1, article > h2 { font-size: clamp(1.7rem, 5vw, 2.5rem); margin-block: .25em; }
+    section { margin-block-start: 1.75rem; }
+    section h2, section h3 { font-size: 1.2rem; margin-block-end: .4em; }
+    section p { margin-block: .5em; }
+    .identity { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Policy languages · لغات السياسة">
+      <a href="#english" lang="en">English policy</a>
+      <a href="#arabic" lang="ar" dir="rtl">السياسة بالعربية</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <article id="english" lang="en" dir="ltr" aria-labelledby="english-title" tabindex="-1">
+      <h1 id="english-title">Student Bag Privacy Policy</h1>
+      <p class="identity">Developer <bdi>mhx20</bdi> · Android package <bdi>com.mhx20.studentbag</bdi></p>
+      <p class="identity"><strong>Effective date</strong> — pending first publication<br>
+        <strong>Last updated</strong> — pending first publication</p>
+      <!-- At first publication, replace both placeholders in each language with the actual publication date. -->
+
+      <section>
+        <h2>Study data and preferences on your device</h2>
+        <p>Student Bag stores your notes and categories, events and reminder settings, calculator history, grade calculator entries, language and theme in local app databases. The currency converter can cache exchange rates and their dates. The app has no sign-in or built-in cloud sync for your study data. Device-level backup or restore can depend on your operating system and its settings.</p>
+        <p>On Android, the app uses notification, vibration and exact-alarm permissions to deliver local reminders. Android can restore scheduling after a restart. You can change notification and alarm access in Android settings. The app uses internet access for exchange rates and Google consent and advertising services.</p>
+      </section>
+
+      <section>
+        <h2>Exchange-rate requests</h2>
+        <p>The converter requests a rate with <code>GET https://api.frankfurter.dev/v2/rate/{from}/{to}</code>. The two path values are the selected currency codes. The app sends an <code>Accept: application/json</code> header, with no query parameters or request body. It calculates the amount on the device and skips the request when both currencies are the same. The service infrastructure receives connection information such as your IP address. Frankfurter states that its API keeps no logs of IP addresses or request URLs and uses Cloudflare for caching and attack protection. <a href="https://frankfurter.dev/">Frankfurter API documentation</a></p>
+      </section>
+
+      <section>
+        <h2>Age eligibility, consent and advertising</h2>
+        <p>Student Bag is intended for ages 13 and older. On Android and iOS, the optional <strong>Age group for ads</strong> setting stores a local yes-or-no eligibility choice. Selecting 18 or older enables the consent check. Selecting an under-18 range or <strong>Prefer not to answer</strong> disables it. Closing the dialog leaves any previous choice in place. Without a saved 18-or-older choice, Student Bag does not start a UMP update or request a banner. Study tools remain available.</p>
+        <p>For eligible users, Google’s User Messaging Platform (UMP) updates consent information at launch or when you select 18 or older. It shows a form when required and stores privacy choices locally. You can change eligibility at the bottom of the home screen. When UMP requires it, <strong>Ad privacy options</strong> appears there for eligible users to review or withdraw choices. Changing eligibility does not reset the consent record. Student Bag requests a banner only when UMP allows ads and the applicable consent checks pass. Where the European consent framework applies, refusal or withdrawal that leaves the required permissions absent blocks the banner, even if UMP would otherwise allow a limited ad request. A failed consent refresh or required form also blocks the banner for that attempt. <a href="https://developers.google.com/admob/flutter/privacy">Google UMP documentation</a></p>
+        <p>The current app requests a non-personalized test banner on the home screen only. Test requests still contact Google. Google documents that its Mobile Ads SDK may process or share information such as IP address and approximate location, ad or app interactions, diagnostics, and device or account identifiers for purposes including ad delivery, measurement and fraud prevention. The merged Android debug manifest excludes the Google Advertising ID permission. Google may still process other identifiers. Study records are omitted from the app’s ad requests. <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android SDK disclosure</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS SDK disclosure</a></p>
+        <p><strong>Current test build.</strong> Student Bag uses Google’s test app and banner identifiers in all build modes. Before production advertising, this section needs to reflect the live ad configuration, participating providers, data uses and regional consent controls.</p>
+      </section>
+
+      <section>
+        <h2>Backups and sharing you choose</h2>
+        <p>Backup export creates an unencrypted JSON file containing your notes and categories, events, up to 30 recent calculations, and saved grade calculator data when available, along with the backup creation time. It excludes theme, language, the exchange-rate cache, age eligibility and consent preferences. You choose the destination using the device’s file picker. If you choose a cloud destination, that service can receive the file.</p>
+        <p>Import reads a file you select and checks its format. After confirmation, restoration replaces the corresponding study records rather than merging them. Sharing a note passes its title and text to the system share sheet. Any app or recipient you choose can keep its own copy and handle it under its own privacy practices.</p>
+      </section>
+
+      <section>
+        <h2>Deleting data</h2>
+        <p>Use the app’s controls to delete notes, categories, events and individual or all calculator-history entries. Deleting a category keeps its notes and removes their category assignment. To remove the app’s local data and preferences together, use <strong>Clear storage</strong> in Android settings or <strong>Delete App</strong> on iOS. Device backups may restore data later. Exported files, shared copies and records held by external services require separate deletion through their locations, recipients or providers.</p>
+      </section>
+
+      <section>
+        <h2>This policy website and contact</h2>
+        <p>This static page sets no cookies and includes no analytics or external scripts. On GitHub Pages, the hosting provider may process connection and access information such as IP addresses. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+        <p>For privacy questions, email <a href="mailto:mhmdalatawna20@gmail.com">mhmdalatawna20@gmail.com</a>. If you contact us, we receive your email address and the information you choose to send.</p>
+        <p>We retain privacy-request correspondence while handling the request and delete it within 90 days after the request is closed, unless further retention is necessary to meet a legal obligation or resolve an ongoing dispute. This retention practice applies only to correspondence we hold. For records held by Google or other providers, use the relevant provider’s deletion process.</p>
+      </section>
+    </article>
+
+    <article id="arabic" lang="ar" dir="rtl" aria-labelledby="arabic-title" tabindex="-1">
+      <h2 id="arabic-title">سياسة خصوصية <bdi dir="ltr">Student Bag</bdi></h2>
+      <p class="identity">التطبيق <bdi dir="ltr">Student Bag</bdi> · المطوّر <bdi dir="ltr">mhx20</bdi> · حزمة أندرويد <bdi dir="ltr">com.mhx20.studentbag</bdi></p>
+      <p class="identity"><strong>تاريخ السريان</strong> — يُحدّد عند النشر الأول<br>
+        <strong>آخر تحديث</strong> — يُحدّد عند النشر الأول</p>
+
+      <section>
+        <h3>بيانات الدراسة والإعدادات على جهازك</h3>
+        <p>يخزّن التطبيق الملاحظات وتصنيفاتها، والمواعيد وإعدادات تذكيرها، وسجل الحاسبة، ومدخلات حاسبة المعدّل، واللغة والمظهر في قواعد بيانات محلية. ويمكن لمحوّل العملات حفظ أسعار الصرف وتواريخها مؤقتًا. التطبيق لا يتطلب تسجيل الدخول ولا يوفّر مزامنة سحابية مدمجة لبيانات الدراسة. وقد يعتمد النسخ الاحتياطي أو الاسترجاع على مستوى الجهاز على نظام التشغيل وإعداداته.</p>
+        <p>على أندرويد، يستخدم التطبيق أذونات الإشعارات والاهتزاز والمنبّهات الدقيقة لإرسال تذكيرات محلية. ويمكن للنظام استعادة جدولتها بعد إعادة التشغيل. يمكنك تغيير أذونات الإشعارات والمنبّهات في إعدادات أندرويد. ويستخدم التطبيق الإنترنت لجلب أسعار الصرف والاتصال بخدمات Google للموافقة والإعلانات.</p>
+      </section>
+
+      <section>
+        <h3>طلبات أسعار الصرف</h3>
+        <p>يطلب محوّل العملات سعر الصرف عبر <bdi dir="ltr"><code>GET https://api.frankfurter.dev/v2/rate/{from}/{to}</code></bdi>. القيمتان في المسار هما رمزا العملتين المختارتين. يرسل التطبيق ترويسة <bdi dir="ltr"><code>Accept: application/json</code></bdi> دون معاملات استعلام أو متن للطلب. ويحسب المبلغ داخل الجهاز ويتخطّى الطلب عند اختيار العملة نفسها للطرفين. تتلقّى البنية التحتية للخدمة معلومات الاتصال مثل عنوان بروتوكول الإنترنت. وتوضح فرانكفورتر أن واجهتها لا تحتفظ بسجلات لعناوين بروتوكول الإنترنت أو روابط الطلبات، وأنها تستخدم كلاودفلير للتخزين المؤقت والحماية من الهجمات. <a href="https://frankfurter.dev/">وثائق واجهة فرانكفورتر</a></p>
+      </section>
+
+      <section>
+        <h3>الفئة العمرية والموافقة والإعلانات</h3>
+        <p>تطبيق <bdi dir="ltr">Student Bag</bdi> مخصّص لمن تبلغ أعمارهم 13 عامًا فأكثر. على أندرويد وآي أو إس، يحفظ إعداد <strong>الفئة العمرية للإعلانات</strong> الاختياري قرار الأهلية بصيغة نعم أو لا على الجهاز. اختيار «18 عامًا فأكثر» يفعّل التحقق من الموافقة. واختيار فئة دون 18 عامًا أو «أفضل عدم الإجابة» يعطّله. إغلاق السؤال يُبقي الاختيار السابق إن وُجد. في غياب اختيار «18 عامًا فأكثر» محفوظ، لا يبدأ التطبيق تحديث الموافقة لدى Google ولا يطلب بانرًا. وتبقى أدوات الدراسة متاحة.</p>
+        <p>للمستخدمين المؤهلين، تحدّث منصة Google لإدارة خيارات الخصوصية (<bdi dir="ltr">UMP</bdi>) معلومات الموافقة عند التشغيل أو عند اختيار «18 عامًا فأكثر». وتعرض نموذجًا عند الحاجة وتحفظ خيارات الخصوصية محليًا. يمكنك تغيير الأهلية أسفل الصفحة الرئيسية. وعندما تشترط المنصة ذلك، تظهر <strong>خيارات خصوصية الإعلانات</strong> هناك للمستخدمين المؤهلين لمراجعة اختياراتهم أو سحبها. تغيير الأهلية لا يمحو سجل الموافقة. يطلب التطبيق البانر فقط إذا سمحت المنصة بذلك واجتازت الموافقة عمليات التحقق المنطبقة. وعند تطبيق إطار الموافقة الأوروبي، يمنع الرفض أو السحب عرض البانر إذا أدى إلى غياب الأذونات اللازمة، حتى عندما تسمح المنصة بطلب إعلان محدود. وإذا تعذّر تحديث الموافقة أو عرض النموذج المطلوب، يمتنع التطبيق عن طلب البانر في تلك المحاولة. <a href="https://developers.google.com/admob/flutter/privacy">وثائق منصة الموافقة من Google</a></p>
+        <p>تطلب النسخة الحالية بانرًا تجريبيًا غير مخصّص في الصفحة الرئيسية فقط. وتتصل الطلبات التجريبية بخدمات Google أيضًا. توضح Google أن حزمة إعلاناتها قد تعالج أو تشارك معلومات مثل عنوان بروتوكول الإنترنت والموقع التقريبي، والتفاعلات مع الإعلان أو التطبيق، وبيانات التشخيص، ومعرّفات الجهاز أو الحساب. وتشمل الأغراض عرض الإعلانات وقياسها ومنع الاحتيال. يخلو بيان أندرويد المدمج للنسخة التجريبية من إذن معرّف إعلانات Google. وقد تعالج Google معرّفات أخرى. لا يضمّن التطبيق سجلات الدراسة في طلبات الإعلان. <a href="https://policies.google.com/technologies/partner-sites?hl=ar">كيفية استخدام Google لبيانات التطبيقات</a> · <a href="https://policies.google.com/privacy?hl=ar">سياسة خصوصية Google</a> · <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">إفصاح حزمة أندرويد</a> · <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">إفصاح حزمة آي أو إس</a></p>
+        <p><strong>النسخة التجريبية الحالية.</strong> يستخدم <bdi dir="ltr">Student Bag</bdi> معرّفات Google التجريبية للتطبيق والبانر في جميع أوضاع البناء. قبل تفعيل الإعلانات الفعلية، يلزم تحديث هذا القسم ليصف إعداد الإعلان الفعلي، والمزوّدين المشاركين، واستخدامات البيانات، وخيارات الموافقة بحسب المنطقة.</p>
+      </section>
+
+      <section>
+        <h3>النسخ الاحتياطي والمشاركة حسب اختيارك</h3>
+        <p>ينشئ التصدير ملف <bdi dir="ltr">JSON</bdi> غير مشفّر يضم الملاحظات وتصنيفاتها والمواعيد، وحتى 30 عملية حسابية حديثة، وبيانات المعدّل المحفوظة إن وُجدت، بالإضافة إلى وقت إنشاء النسخة. لا يشمل الملف المظهر أو اللغة أو أسعار الصرف المخزّنة مؤقتًا أو أهلية الإعلانات أو تفضيلات الموافقة. تختار مكان الحفظ بواسطة منتقي الملفات في جهازك. إذا اخترت وجهة سحابية، يمكن أن تتلقّى تلك الخدمة الملف.</p>
+        <p>عند الاستيراد، يقرأ التطبيق الملف الذي تختاره ويفحص صيغته. وبعد التأكيد، تستبدل الاستعادة السجلات الدراسية المعنية دون دمجها. وعند مشاركة ملاحظة، يمرّر التطبيق عنوانها ونصها إلى واجهة المشاركة في النظام. وقد يحتفظ التطبيق أو المستلم الذي تختاره بنسخة خاصة به ويتعامل معها وفق ممارسات الخصوصية لديه.</p>
+      </section>
+
+      <section>
+        <h3>حذف البيانات</h3>
+        <p>يمكنك حذف الملاحظات والتصنيفات والمواعيد، وحذف عملية حسابية واحدة أو سجل الحاسبة كاملًا، من داخل التطبيق. عند حذف تصنيف، تبقى ملاحظاته دون هذا التصنيف. ولمسح بيانات التطبيق وإعداداته المحلية معًا، استخدم <strong>محو مساحة التخزين</strong> في إعدادات أندرويد أو <strong>حذف التطبيق</strong> على آي أو إس. قد تستعيد نسخ الجهاز الاحتياطية البيانات لاحقًا. تُحذف الملفات المصدّرة والنسخ المشتركة والسجلات لدى الخدمات الخارجية بصورة منفصلة عبر أماكن حفظها أو مستلميها أو مزوّديها.</p>
+      </section>
+
+      <section>
+        <h3>موقع السياسة والتواصل</h3>
+        <p>لا تضع هذه الصفحة الثابتة ملفات تعريف ارتباط، ولا تحتوي على أدوات تحليل أو نصوص برمجية خارجية. عند استضافتها على <bdi dir="ltr">GitHub Pages</bdi>، قد يعالج مزوّد الاستضافة معلومات الاتصال والوصول، مثل عناوين بروتوكول الإنترنت. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">بيان خصوصية GitHub</a></p>
+        <p>للاستفسارات المتعلقة بالخصوصية، راسلنا على <a href="mailto:mhmdalatawna20@gmail.com"><bdi dir="ltr">mhmdalatawna20@gmail.com</bdi></a>. عندما تراسلنا، نتلقّى عنوان بريدك والمعلومات التي تختار إرسالها.</p>
+        <p>نحتفظ بالمراسلات المتعلقة بطلبات الخصوصية أثناء معالجة الطلب، ونحذفها خلال 90 يومًا من إغلاقه، إلا إذا كان الاحتفاظ بها مدة أطول ضروريًا للوفاء بالتزام قانوني أو لتسوية نزاع قائم. تنطبق هذه الممارسة على المراسلات التي نحتفظ بها فقط. ولحذف السجلات التي تحتفظ بها Google أو أي جهة أخرى، اتّبع إجراءات الحذف لدى الجهة المعنية.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
